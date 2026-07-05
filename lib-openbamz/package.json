@@ -1,0 +1,8 @@
+{
+  "name": "openbamz-lib",
+  "version": "0.1.0",
+  "description": "Open BamZ en mode librairie (1 projet = 1 app)",
+  "type": "module",
+  "main": "index.js",
+  "license": "MIT"
+}

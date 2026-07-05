@@ -5,7 +5,8 @@
     "scripts": {
         "start": "nodejs src/index.js",
         "debug": "nodemon --watch src --ext mjs,cjs,js,html,json,sql --nolazy --exec 'kill-port -k 5858/tcp; node --trace-deprecation --inspect=0.0.0.0:5858 src/index.js'",
-        "release": "cross-env release-it"
+        "release": "cross-env release-it",
+        "test": "node --test 'lib-openbamz/test/**/*.test.js'"
     },
     "nodemonConfig": {
         "-ignore": [
